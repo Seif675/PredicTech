@@ -2,6 +2,13 @@
 
 [Français](README.md) | **English**
 
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
+![NanoEdge AI](https://img.shields.io/badge/NanoEdge_AI-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
+![ESP8266 / ESP32](https://img.shields.io/badge/ESP8266_%7C_ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+
 **IoT predictive maintenance system based on STM32 and NanoEdge AI**
 
 PredicTech monitors the current of an electric motor. An STM32F407 board detects anomalies locally with a NanoEdge AI library, a Wi-Fi gateway (ESP8266 or ESP32) publishes the results to HiveMQ Cloud, and a Flutter app displays them in real time.
@@ -9,6 +16,13 @@ PredicTech monitors the current of an electric motor. An STM32F407 board detects
 ![Demo: the current changes, the board detects the anomaly, the alert reaches the app](media/demo.gif)
 
 Built during an internship at CSF (Conseil, Solution, Formation) in 2026. The internship used an ESP8266; an ESP32 version was added later.
+
+## Innovation
+
+- **The AI runs on the board, not in the cloud**: the STM32 detects the anomaly on site, even without Internet.
+- **It learns on site**: press a button and the board learns the normal current of its own motor.
+- **A tiny model**: about 0.1 KB of RAM, on a low-cost microcontroller.
+- **The alert reaches the phone**: from the reading to the Flutter app in real time, over encrypted MQTT.
 
 ## Results
 

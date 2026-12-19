@@ -2,6 +2,13 @@
 
 **Français** | [English](README_EN.md)
 
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
+![NanoEdge AI](https://img.shields.io/badge/NanoEdge_AI-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
+![ESP8266 / ESP32](https://img.shields.io/badge/ESP8266_%7C_ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
+
 **Système IoT de maintenance prédictive basé sur STM32 et NanoEdge AI**
 
 PredicTech surveille le courant d'un moteur électrique. Une carte STM32F407 détecte les anomalies localement avec une bibliothèque NanoEdge AI, une passerelle Wi-Fi (ESP8266 ou ESP32) publie les résultats sur HiveMQ Cloud, et une application Flutter les affiche en temps réel.
@@ -9,6 +16,13 @@ PredicTech surveille le courant d'un moteur électrique. Une carte STM32F407 dé
 ![Démonstration : le courant change, la carte détecte l'anomalie, l'alerte arrive dans l'application](media/demo.gif)
 
 Projet réalisé pendant un stage d'initiation chez CSF (Conseil, Solution, Formation), 2026. Le stage utilisait un ESP8266 ; une version ESP32 a été ajoutée ensuite.
+
+## Innovation
+
+- **L'IA tourne dans la carte, pas dans le cloud** : le STM32 détecte l'anomalie sur place, même sans Internet.
+- **Elle apprend chez le client** : un appui sur un bouton et la carte apprend le courant normal de son propre moteur.
+- **Un modèle minuscule** : environ 0,1 Ko de RAM, sur un microcontrôleur à bas coût.
+- **L'alerte arrive sur le téléphone** : de la mesure à l'application Flutter en temps réel, par MQTT chiffré.
 
 ## Résultats
 
