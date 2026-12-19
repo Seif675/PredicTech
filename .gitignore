@@ -34,6 +34,7 @@ stm32/**/.metadata/
 
 # Arduino
 esp8266/**/build/
+esp32/**/build/
 
 # IDE / OS
 .idea/
