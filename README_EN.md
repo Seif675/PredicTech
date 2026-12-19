@@ -52,8 +52,7 @@ HiveMQ Cloud ──► Flutter app ◄──► Firebase (authentication, chat)
 
 ## Videos
 
-- [Short demo](videos/demonstration_courte.mp4) (1 min 05): from the sensor to the app
-- [Full demo](videos/demonstration_prototype.mp4) (1 min 42)
+- [Prototype demo](videos/demonstration_courte.mp4) (1 min 05): from the sensor to the app
 - [NanoEdge AI validation with the Serial Emulator](videos/validation_nanoedge_serial_emulator.mp4)
 
 ## Wiring
