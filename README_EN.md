@@ -62,7 +62,7 @@ HiveMQ Cloud ──► Flutter app ◄──► Firebase (authentication, chat)
 | `media` | Demo GIF and wiring diagram |
 | `videos` | Demo videos |
 | `photos` | Hardware setup and app screenshots |
-| `docs` | In French: [internship report](docs/Rapport_de_stage_PredicTech.pdf), [defence slides](docs/Presentation_Soutenance_PredicTech.pdf), [short presentation](docs/Presentation_Courte_PredicTech.pdf) (ESP32 version, with Ala Toumi) |
+| `docs` | In French: [internship report](docs/Rapport_de_stage_PredicTech.pdf), [defence slides](docs/Presentation_Soutenance_PredicTech.pdf), [short presentation](docs/Presentation_Courte_PredicTech.pdf) (ESP32 version) |
 
 ## Videos
 

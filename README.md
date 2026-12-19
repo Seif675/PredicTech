@@ -64,7 +64,7 @@ HiveMQ Cloud ──► Application Flutter ◄──► Firebase (authentificati
 | `media` | GIF de démonstration et schéma de câblage |
 | `videos` | Vidéos de démonstration |
 | `photos` | Montage et captures de l'application |
-| `docs` | [Rapport de stage](docs/Rapport_de_stage_PredicTech.pdf) et [présentation de soutenance](docs/Presentation_Soutenance_PredicTech.pdf), [présentation courte](docs/Presentation_Courte_PredicTech.pdf) (version ESP32, avec Ala Toumi) |
+| `docs` | [Rapport de stage](docs/Rapport_de_stage_PredicTech.pdf) et [présentation de soutenance](docs/Presentation_Soutenance_PredicTech.pdf), [présentation courte](docs/Presentation_Courte_PredicTech.pdf) (version ESP32) |
 
 ## Vidéos
 
