@@ -1,0 +1,17 @@
+[
+  {
+    "absolute": {
+      "input_dimension": {
+        "n_samples": 150,
+        "n_features": 1,
+        "n_channels": 1
+      },
+      "output_dimension": {
+        "n_samples": 150,
+        "n_features": 1,
+        "n_channels": 1
+      },
+      "context": null
+    }
+  }
+]

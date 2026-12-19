@@ -1,0 +1,91 @@
+{
+    "accelerators": [],
+    "algorithm_type": "on_board_training",
+    "commit": "HEAD",
+    "compilation_date": "2026-08-05T11:56:53.200244",
+    "compilation_flags": {
+        "float_abi": "hard",
+        "fshort_enums": true,
+        "short_wchar": false
+    },
+    "compilation_str": "{'compilation_dict':{'request_type':'library','api':{'env':'PROD','version':'v3'},'version':{'web_api':{'env':'PROD','version':'v3'},'local_api':{'version':'2026.06.22.0','platform':'win64'},'studio':'5.2.0'},'compilation_flags':{'float_abi':'hard','short_wchar':false,'fshort_enums':true,'use_knowledge':false},'mcu':'cortex-m4_st_stm32f4_stm32f407g-disc1','sensor':'','accelerators':[],'request_origin':'manual','algorithm_type':'on_board_training','lib_version':'v3_b0d8eda','info':{'progression':{'evals_done':9900,'optimization_progress':0.495,'elapsed_time':783,'cpu_info':{'cpu_nb_cores':16,'cpu_nb_cores_for_optimization':11},'state':'paused'},'max_ram':192000,'max_flash':1024000,'optimization_global_id':'cc7efcea6b1a363ec19d1f0521d82695','version':{'local_api':'2026.06.22.0','studio':'5.2.0'},'creation_date':'2026-08-05T11:23:48+00:00'},'class_names':'nominal,anomaly','results':[{'result_id':326,'combination':{'type':'anomaly_detection','name':'ZSM','params':{'z_mean_factor':0.44,'z_max_factor':1.0,'threshold_ratio':0.86,'z_score_norm':'abs','tmp_dir_path':null},'preprocessing_chain':[{'absolute':{}}]},'model':null,'performance':{'performance':{'score':0.9785,'main_kpi':0.995},'memory_usage':{'estimated_ram':56,'estimated_flash':40,'estimated_flash_knowledge':null}},'learning_min_lines':150,'knowledge':'eNqtkt1uwyAMhV-lyvUUQQMk2atUFWKEtUj8RECqrlXefYZ0bTZ1uxp3_o5tjjHXagxqDF6qGLU7VK-b3bUSb9GbKSmIrpV245T4oK1yUXtXmONR2NGoCBGm6GUD5F2JNIUFFSCPwjllCpiB-Cn9UyfpXVLnBKGbjJnnPTDrB2VKy6gPThhulLs1WN-Y42WiqC_qBmKWkz7p9JFJnW2kIzg4ejPwIJL2wFHdMZQPJg2iGJMW0i7cKgGWhUw-lCTS9OW0DNMOk-2SJM6PnOWCW-XjHqvdH6I4g0i_RGj3s7B5rpU6jFBRIVPb8jYiOFg3l8KUZ11cRumD4s4HCyj_ggrwt1wuXbpvKlvMH2ZbU8Q6xljfkJ61iOR9xDRkDdcEt6hlPaENIl2L2P7JeOu51_bXY-UCeVr20PUUM0Qp7ZqeNv298HfdLhom3Tx_Asnc6Pc=','knowledge_dat':null,'commit_tag_used':'v3_b0d8eda'}],'data':{'nb_cols':1,'nb_lines':[[{'file_type':'nominal','nb_lines':300},{'file_type':'anomaly','nb_lines':300}]]},'toolchain_type':'gcc','only_emulators':false},'sign':72243,'license_key':'***'}",
+    "compile_emulators": true,
+    "compile_library": true,
+    "data": {
+        "nb_cols": 1,
+        "nb_lines": [
+            [
+                {
+                    "file_type": "nominal",
+                    "nb_lines": 300
+                },
+                {
+                    "file_type": "anomaly",
+                    "nb_lines": 300
+                }
+            ]
+        ]
+    },
+    "learning_min_lines": 150,
+    "lib_limited": false,
+    "library_id": "6a732505bb7e9eebebf506cd",
+    "library_md5sum": "996e355f69adb7a9185bcdfe029713d0",
+    "mcu": "cortex-m4_st_stm32f4_stm32f407g-disc1",
+    "mcu_cpn": "STM32F407G-DISC1",
+    "mcu_display_name": "STM32F407G-DISC1 - STMicroelectronics",
+    "mcu_family": "STM32F4 Series",
+    "mcu_group": "demo",
+    "mcu_type": "cortex-m4",
+    "mcu_vendor": "STMicroelectronics",
+    "optimization_info": {
+        "creation_date": "2026-08-05T11:23:48+00:00",
+        "max_flash": 1024000,
+        "max_ram": 192000,
+        "optimization_global_id": "cc7efcea6b1a363ec19d1f0521d82695",
+        "progression": {
+            "cpu_info": {
+                "cpu_nb_cores": 16,
+                "cpu_nb_cores_for_optimization": 11
+            },
+            "elapsed_time": 783,
+            "evals_done": 9900,
+            "optimization_progress": 0.495,
+            "state": "paused"
+        },
+        "version": {
+            "local_api": "2026.06.22.0",
+            "studio": "5.2.0"
+        }
+    },
+    "performance": {
+        "memory_usage": {
+            "estimated_flash": 40,
+            "estimated_flash_knowledge": null,
+            "estimated_ram": 56
+        },
+        "performance": {
+            "main_kpi": 0.995,
+            "score": 0.9785
+        }
+    },
+    "request_type": "library",
+    "sensor": "",
+    "studio_info": {
+        "local_api": {
+            "platform": "win64",
+            "version": "2026.06.22.0"
+        },
+        "studio": "5.2.0",
+        "web_api": {
+            "env": "PROD",
+            "version": "v3"
+        }
+    },
+    "toolchain_version": "arm-none-eabi-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009",
+    "user_info": {
+        "company": "Isimg",
+        "email": "seifelislam.elanes@isimg.tn",
+        "first_name": "Seif El Islam",
+        "last_name": "Elanes"
+    }
+}

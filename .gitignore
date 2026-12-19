@@ -1,0 +1,43 @@
+# Secrets
+**/secrets.h
+**/key.properties
+*.jks
+*.keystore
+.env
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+flutter_app/build/
+*.apk
+*.aab
+
+# Android
+**/.gradle/
+**/.kotlin/
+**/local.properties
+**/hs_err_pid*.log
+**/replay_pid*.log
+
+# STM32CubeIDE
+stm32/**/Debug/
+stm32/**/Release/
+stm32/**/.settings/
+stm32/**/.metadata/
+*.launch
+*.o
+*.d
+*.elf
+*.map
+*.list
+
+# Arduino
+esp8266/**/build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
