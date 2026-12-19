@@ -54,8 +54,8 @@ HiveMQ Cloud ──► Application Flutter ◄──► Firebase (authentificati
 
 ## Vidéos
 
-- [Démonstration complète](videos/demonstration_prototype.mp4) (1 min 42) : du capteur à l'application
-- [Démonstration courte](videos/demonstration_courte.mp4) (1 min 05)
+- [Démonstration courte](videos/demonstration_courte.mp4) (1 min 05) : du capteur à l'application
+- [Démonstration complète](videos/demonstration_prototype.mp4) (1 min 42)
 - [Validation NanoEdge AI avec le Serial Emulator](videos/validation_nanoedge_serial_emulator.mp4)
 
 ## Câblage
